@@ -41,7 +41,10 @@ Are you always on Low Mana?,^xFFFFFF是否处于低^x7070FF魔^7状态?
 "but you can use this option to force it if necessary.","如有必要可用此选项强制应用。"
 "You will automatically be considered to be on Low Mana if you have at least 50% mana reserved,","^xFFFFFF如果你至少有 50% ^x7070FF魔力^7保留将自动被视为低^x7070FF魔^7状态,"
 "You will automatically be considered to be on Low Energy Shield if you have at least 50% ES reserved,","^xFFFFFF如果你至少有 50% ^x88FFFF能量护盾^7保留将自动被视为低^x88FFFF盾^7状态,"
-Do you always have Energy Shield?,^xFFFFFF是否一直有^x88FFFF能量护盾^7?
+Do you always have Energy Shield?,^xFFFFFF你是否一直有^x88FFFF能量护盾^7?
+Do you have unbroken Ward?,^xFFFFFF你是否一直有^xFFFF77结界^7?
+"You will automatically be considered to have unbroken Ward if you have Olroth's Resolve active or","^xFFFFFF如果你有^xAF6025【欧罗什的决心】^7生效将自动被视为拥有不会破碎的^xFFFF77结界，^7"
+"an Iron Flask with enough Flask Charges gained on Ward Break.","^7有充能足够的^xFFFF77结界^7破碎时使用的坚铁药剂也可。"
 Are your Minions always on Full Life?,^7你的召唤物是否一直处于满^xE05030血^7状态?
 Are your Minions always on Low Life?,^7你的召唤物是否一直处于低^xE05030血^7状态?
 Minion is always on Full Energy Shield?,^7你的召唤物是否处于满^x88FFFF盾^7状态?
@@ -90,7 +93,11 @@ Exerted/Boosted calc mode:,增助/增强计算模式:
 "Max Hit","最大击中"
 "Controls how exerted attacks from Warcries are calculated:","控制如何计算战吼后的增助攻击:"
 "Averages out Warcry usage with cast time, attack speed and warcry cooldown.","用施法时间，攻击速度和战吼冷却时间计算平均战吼使用率。"
-"Max Hit: Shows maximum hit for lining up all warcries.","最大击中:显示排列所有战吼的最大击中伤害。"
+"Max Hit: Shows maximum hit for lining up all warcries.","最大击中：显示排列所有战吼的最大击中伤害。"
+Pact calc mode:,契约计算模式:
+Controls how Empowered spells from Pacts are calculated:,控制契约中法术增幅的计算方式：
+Average: Averages the effect based on Pact uptime.,平均：根据契约上线时间计算效果的平均值。
+Max Hit: Applies the full effect to one Empowered spell.,最大击中：将全部效果应用于一个受增幅法术。
 "Disable Emperor's Vigilance Bypass","禁用【皇帝的警戒】的规避效果"
 Don't disable items,不禁用物品
 "Ignore the effects of things which disable items, like Bringer of Rain","忽略那些使物品失效的效果，比如祭礼之雨"
@@ -427,6 +434,11 @@ Controls how the chance on hit to ignore enemy physical damage reduction is calc
 	Max Effect: always ignores if you have any chance,	最大效果：只要你有几率就总是无视
 # of Blood Charges (if not maximum):,【赤炼球】数量 (如果不是最大值):
 # of Spirit Charges:,【精神球】数量:
+# of Spirit Infusions:,【灵魂灌注】层数:
+Each stack of Spirit Infusion grants:,每层【灵魂灌注】赋予:
+Channelling Spells deal 5% more Damage and ,引导技能伤害总增5%和
+Channelling Spells have 10% more Cost,引导技能消耗总增10%
+Maximum 10 stacks,上限为10层
 Do your Minions use Power Charges?,你的召唤物有【暴击球】?
 Do your Minions use Frenzy Charges?,你的召唤物有【狂怒球】?
 Do your Minions use Endur. Charges?,你的召唤物有【耐力球】?
@@ -534,13 +546,19 @@ Summoned Golem in past 8 Seconds?,过去8秒内召唤了魔像?
 Summoned Golem in past 10 Seconds?,过去10秒内召唤了魔像?
 # of Nearby Allies:,附近的友军数:
 # of Nearby Corpses:,附近的灵枢数:
-# of Summoned Minions:,召唤物数:
+# of Summoned Minions (if not maximum):,召唤物数(如果不是最大值):
+Use this to override the count if you do not have all your minions summoned,如果尚未召唤完所有召唤物，请使用此选项来覆盖计数
 # of non-vaal skill Summoned Minions:,非瓦尔技能召唤物数:
+# of Permanent Minions (if not maximum):,永久召唤物数(如果不是最大值):
+Use this to override the count if you do not have all your permanent minions summoned,如果尚未召唤完所有永久召唤物，请使用此选项来覆盖计数
 Are you on Consecrated Ground?,你在【奉献地面】上?
 "In addition to allowing any 'while on Consecrated Ground' modifiers to apply,","启用时 '你在【奉献地面】上' 之类的修正生效,"
 Consecrated Ground grants 5% Life Regeneration to players and allies.,^xFFFFFF【奉献地面】使在上面的玩家和友军获得每秒6%^xE05030生命^7回复。
 Are you on Profane Ground?,你在【渎神地面】上?
 Minion on Profane Ground?,召唤物在【渎神地面】上?
+Are you on Brine Ground?,你在【盐水地面】上?
+Allies on your Brine Ground gain 10% of Physical Damage as extra Cold Damage and as extra Lightning Damage,友军在你的【盐水地面】上获得额外冰霜和闪电伤害，其数值等同于物理伤害的 10%
+Minion on Brine Ground?,召唤物在【盐水地面】上?
 Are you on Caustic Ground?,你在【腐蚀地面】上?
 Are you on Fungal Ground?,你在【真菌地表】上?
 Allies on your Fungal Ground gain +25% Chaos Resistance.,^xFFFFFF【真菌地表】上的友军获得+25%^xD02090混沌^7抗性。
@@ -893,14 +911,18 @@ This option will also allow you to input the effect of Scorched.,^xFFFFFF此选�
 Effect of Scorched:,^xB97123【灼烧】^xFFFFFF效果:
 This effect will only be applied while you can inflict Scorched.,^xFFFFFF此效果仅在你能造成^xB97123【灼烧】^7时启用。
 Scorch Stacks,^xB97123【灼烧】^7层数
-Amount of stacks of Scorch applied to the enemy.,^7对敌人施加的^xB97123【灼烧】^7的层数
+Amount of stacks of Scorch applied to the enemy.,^7对敌人施加的^xB97123【灼烧】^7的层数。
 Is the enemy on Scorched Ground?,^xFFFFFF敌人是否在^xB97123【灼烧地面】^7上?
 This also implies that the enemy is Scorched.,^xFFFFFF这也意味着敌人在^xB97123【灼烧】^7。
 Is the enemy Chilled?,^xFFFFFF敌人是否^x3F6DB3【冰缓】^7?
 Seconds of chill on enemy?,^7敌人^x3F6DB3【冰缓】^7时长?
 Is the enemy Chilled by your Hits?,^xFFFFFF敌人是否因你的击中而^x3F6DB3【冰缓】^7?
 Hoarfrost Stacks,^x3F6DB3【白霜】 ^7叠层
-Amount of stacks of ^x3F6DB3Hoarfrost ^7applied to the enemy.,^7对敌人施加的^xB97123【白霜】^7的层数
+Amount of stacks of Hoarfrost applied to the enemy.,^7对敌人施加的^x3F6DB3【白霜】^7的层数。
+Barnacle Stacks,^x3F6DB3【藤壶】 ^7叠层
+Amount of stacks of Barnacle applied to the enemy.,^7对敌人施加的^x3F6DB3【藤壶】^7的层数。
+(Enemies affected by Barnacles Convert 5% of Physical Damage to Cold and have 5% increased duration of Chill and Freeze on them.,^8（受【藤壶】影响的敌人）将5%的物理伤害转换为冰冷伤害，并使他们受到的冰缓和冻结效果持续时间延长5%。
+Each instance of Barnacles lasts 30 seconds and can be inflicted up to 10 times),每层【藤壶】实例持续30秒，最多施加10层)。
 Is the enemy Frozen?,^xFFFFFF敌人是否^x3F6DB3【冰冻】^7?
 Seconds of freeze on enemy?,^7敌人^x3F6DB3【冰冻】^7时长?
 Is the enemy Brittle?,^xFFFFFF敌人是否^x3F6DB3【易碎】^7?
@@ -965,6 +987,10 @@ Enemies on Profane Ground receive the following modifiers:,【渎神地面】使
 # of Grasping Vines affecting enemy:,敌人所受【缓速蔓藤】数:
 Is the enemy on Fungal Ground?,敌人是否在【真菌地表】上?
 Enemies on your Fungal Ground have -10% to all Resistances.,你所创造【真菌地表】上的敌人-10%全部抗性。
+Is the enemy on Brine Ground?,敌人是否在【盐水地面】上?
+Enemies on your Brine Ground have ,你所创造【盐水地面】上的敌人
+30% increased effect of Lightning and Cold Ailments on them and ,所受闪电和冰霜异常状态效果提高30%
+have 25% reduced Armour and Evasion Rating.,且护甲和闪避降低25%。
 Is the enemy in a Chilling area?,^7敌人是否在【冰缓地面】上?
 Is the enemy in the Frost Shield area?,敌人是否在【寒霜护盾】范围内?
 Is the enemy Life% higher than yours?,^7敌人是否^xE05030生命^7百分比高于你?
@@ -986,7 +1012,7 @@ This option sets whether or not the enemy has hit you with Lightning Damage in t
 Mania Stacks apply:,狂热叠层施加:
 	4% inc Damage Taken per stack,	每层使承受伤害提高 4%
 	2% reduced Action Speed per stack,	每层使行动速度降低 2%
-	10% reduced Life ^7and ^x88FFFFEnergy Shield ^7Recovery Rate per stack,	^7每层使^xE05030生命^7和^x88FFFF能量护盾^7再生率降低 10%
+	10% reduced Life and Energy Shield Recovery Rate per stack,	^7每层使^xE05030生命^7和^x88FFFF能量护盾^7再生率降低 10%
 Enemy Stats,敌人数据
 Enemy Level:,敌人等级:
 This overrides the default enemy level used to estimate your hit and evade chance.,^xFFFFFF此设置决定会影响你的命中和^x33FF77闪避^7几率估算的敌人等级。
@@ -1086,49 +1112,3 @@ Enemy Skill Chaos Damage:,敌人技能^xD02090混沌^7伤害:
 
 
 Custom Modifiers,自定义修正
-
-Are you Sprinting?,你是否在冲刺?
-Are you surrounded?,你是否被包围?
-You are surrounded if there are at least 5 Enemies within 3 metres of you,"如果你周围 3 米范围内至少有 5 名敌人,则你被视为被包围"
-Do you have Quicksand Hourglass?,你是否拥有流沙沙漏?
-this will enable the Quicksand Hourglass buff itself,这将使时空法师的升华天赋流沙沙漏的增益效果自行启用
-# of Tailwind Stacks:,流顺之风(锐眼)层数:
-Are you out of Life Flask uses?,你的生命药水使用完了吗?
-Do you have a Charm active?,你是否有一个护符处于激活状态?
-This is automatically enable if you have a charm active.,如果你有一个护符处于激活状态，这将自动启用
-Is a Companion in your Presence?,你存在范围内是否有同伴?
-# of Minions in your Presence:,你存在范围内的召唤物数量:
-Have you been Stunned Recently?,你近期是否被眩晕过?
-Infusion consumed recently?,近期是否消耗过灌注?
-Are you in dodge roll?,你是否处于翻滚闪避状态?
-Do your hits always Heavy Stun?,你的击中是否总是造成沉重眩晕?
-Reserved Darkness:,保留的黑暗值(夏乌拉侍僧):
-Elemental Resistance penalty:,元素抗性惩罚:
-Cooldown calculation mode:,冷却时间计算模式:
-"Controls how the cooldown for skills is calculated:",控制技能冷却时间的计算方式:
-"	Base: The cooldown is calculated with normal behavior.",    基础模式:冷却时间按照正常行为计算.
-"	Average: The cooldown is adjusted to reflect the average time between uses, factoring in effects such as a chance to not consume a cooldown.",    平均模式:冷却时间被调整为技能使用间隔的平均时间，并考虑概率不消耗冷却时间等效果.
-Disable EHP gain on block/suppress:,禁用格挡/压制时的生命值获取
-Sets the EHP calc to not apply gain on block and suppress effects,有效生命值的计算不再考虑格挡和压制时的获取
-Distance to enemy:,与敌人的距离:
-# different Ammo Types Shot past 10s,过去10秒内射出的不同弹药类型数量
-# different Grenade Types Shot past 10s,过去10秒内射出的不同榴弹类型数量
-Is the Bleed Aggravated?,该流血是否已被恶化加剧?
-Is enemy Armour Broken?,敌人是否被破甲?
-# of Broken Armour on enemy (if not maximum):,敌人被破坏的护甲:
-"Use this field to set a custom Armour Break value.",设置自定义的护甲破坏值
-"If left empty or set to 0, Fully Broken Armour will be assumed.",如果留空或设置为0,将假定护甲已被完全破坏
-"Armour cannot be broken below 0 unless stated otherwise.",除非另有说明,否则护甲不能被击破至0以下
-Is the enemy Dazed?,敌人是否被目眩?
-Is the enemy Pinned?,敌人是否被钉身?
-Is the enemy Immobilised?,敌人是否被禁锢?
-Is the enemy Heavy Stunned?,敌人是否被沉重眩晕?
-Is the enemy Critically Weak,敌人是否有暴击弱点?
-Critically weakness stacks:,暴击弱点层数:
-Does enemy have Open Weakness?,敌人是否有暴露弱点(亚马逊)？
-Enemy Open Weakness Presence?,存在范围内是否有带有暴露弱点(亚马逊)的敌人?
-# of Bleeds on enemy (if not average):,敌人身上的流血层数:
-# of incision Stacks:,敌人身上的切割层数:
-# of Poisons on enemy (if not average):,敌人身上的中毒层数:
-Quest Rewards,剧情章节奖励
-Endgame (-60%),终局(-60%)

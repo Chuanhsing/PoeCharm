@@ -48,6 +48,20 @@ Infernal Cry:,炼狱战吼:
 Ancestral Cry:,先祖战吼:
 Exerted Attacks:,增助攻击:
 Fist of War:,战争铁拳:
+
+
+Empowered Spells:,受增幅技能:
+# of Empowered,增幅次数
+Beam Chains,光束连锁
+Cascades,爆发
+Pact of Beidat:,贝达特契约:
+Pact of Ghorr:,咕尔契约:
+Pact of K'Tash:,科塔席契约:
+Pact of Lycia:,莉西娅契约:
+
+
+
+
 Skill Damage over Time:,技能持续伤害:
 Total Multiplier:,总加成:
 Damage over Time:,持续伤害:
@@ -78,6 +92,7 @@ Crits:,暴击:
 Inc. Crit Chance:,暴击几率提高:
 Crit Chance:,暴击率:
 Crit Multiplier:,暴击伤害加成:
+Crit Bifurcates:,暴击分岔:
 Crit Effect Mod:,有效暴伤修正:
 MH Inc. Crit Chance:,暴击率提高(主手):
 MH Crit Chance:,暴击率(主手):
@@ -131,6 +146,7 @@ Tertiary Duration:,三阶段持续时间:
 Aura Duration:,光环持续时间:
 Reserve Duration:,保留持续时间:
 Soul Gain Prevent.:,阻灵术:
+Soul Refund Chance:,灵魂重获几率:
 Uptime:,正常启用时长:
 Secondary Uptime:,二阶段启用时长:
 Tertiary Uptime:,三阶段启用时长:
@@ -558,9 +574,13 @@ Mind over Matter %:,心灵升华抵御比例:
 Guard:,防卫技能:
 Aegis:,圣盾技能:
 Frost Shield:,冰霜护盾技能:
+Minion Ally:,召唤物友军:
 Spectre Ally:,灵体友军:
 Totem Ally:,图腾友军:
 Vaal Rejuv. Totem:,瓦尔回春图腾:
+Sentinel of Radiance:,光辉哨兵:
+Void Spawn Ally:,虚空造物友军:
+Stone Golem Ally:,巨石魔像友军:
 Soul Link:,灵魂羁绊:
 Hits before death:,敌人需出手次数:
 "Effective ""Health"" Pool:",有效生命值:
@@ -590,8 +610,5 @@ Net Mana Recovery:,魔力净回复:
 Net ES Recovery:,能量护盾净回复:
 Net Energy Shield Recovery:,能量护盾净回复:
 Enemy Degens:,敌人扣血:
-Spirit:,精魂:
-Deflection:,偏转:
-Charms:,护符:
 
 
